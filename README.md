@@ -29,7 +29,7 @@ li ordina per rapporto qualità/prezzo, rispetta il budget e prepara il carrello
 Requisiti: Python 3.10 o superiore.
 
 ```powershell
-git clone https://github.com/<tuo-utente>/progetti-acquisti.git
+git clone https://github.com/Sapo2k3/progetti-acquisti.git
 cd progetti-acquisti
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
